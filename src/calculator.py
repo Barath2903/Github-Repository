@@ -15,8 +15,8 @@ def multiply(a, b):
 
 def divide(a, b):
     if b == 0:
-        raise ValueError("Cannot divide by zero")
-    return a / b
+        raise ValueError("Cannot divide by zero [developer2 latest]")
+    return float(f"{a / b:.3f}")
 
 
 def power(a, b):
@@ -24,6 +24,7 @@ def power(a, b):
 
 
 if __name__ == "__main__":
+    print("Developer2 branch output")
     print("Add:", add(10, 5))
     print("Subtract:", subtract(10, 5))
     print("Multiply:", multiply(10, 5))
